@@ -1,0 +1,2814 @@
+.fw-section-height-sm {
+    height: 240px;
+}
+
+.fw-section-height-md {
+    height: 300px;
+}
+
+.fw-section-height-lg {
+    height: 440px;
+}
+
+.fw-section-height-custom,
+.fw-column-height-custom {
+    overflow: hidden;
+}
+
+/* Animation Element */
+
+.fw-animated-element {
+    visibility: hidden !important;
+}
+
+.fw-animated-element.animated {
+    visibility: visible !important;
+}
+
+section {
+    position: relative;
+}
+
+/* Content Row Overlay */
+
+.fw-main-row-overlay {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.core_customoverlay {
+    position: relative;
+    z-index: 1;
+}
+
+/* Content Layout */
+
+/* -------------------------------------------------- */
+
+/* Content Row Overlay */
+
+.overlay_color_1 {
+    background-color: #d12a5c !important;
+}
+
+.overlay_color_2 {
+    background-color: #49ca9f !important;
+}
+
+.overlay_color_3 {
+    background-color: #1f1f1f !important;
+}
+
+.overlay_color_4 {
+    background-color: #808080 !important;
+}
+
+.overlay_color_5 {
+    background-color: #ebebeb !important;
+}
+
+.fw-content-overlay-sm {
+    margin-bottom: -40px;
+}
+
+.fw-content-overlay-md {
+    margin-bottom: -80px;
+}
+
+.fw-content-overlay-lg {
+    margin-bottom: -120px;
+}
+
+.fw-section-height-sm {
+    height: 240px;
+}
+
+.fw-section-height-md {
+    height: 300px;
+}
+
+.fw-section-height-lg {
+    height: 440px;
+}
+
+.fw-section-height-custom,
+.fw-column-height-custom {
+    overflow: hidden;
+}
+
+@media (max-width: 991px) {
+    .fw-content-overlay-sm {
+        margin-bottom: -20px;
+    }
+    .fw-content-overlay-md {
+        margin-bottom: -40px;
+    }
+    .fw-content-overlay-lg {
+        margin-bottom: -60px;
+    }
+}
+
+@media (max-width: 767px) {
+    .fw-section-height-lg {
+        height: 300px;
+    }
+}
+
+.fw-section-space-sm .fw-main-row-custom .fw-container,
+.fw-section-space-sm .fw-main-row .fw-container,
+.fw-section-space-sm .fw-main-row-custom .fw-container-fluid,
+.fw-section-space-sm .fw-main-row .fw-container-fluid {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.fw-section-space-md .fw-main-row-custom .fw-container,
+.fw-section-space-md .fw-main-row .fw-container,
+.fw-section-space-md .fw-main-row-custom .fw-container-fluid,
+.fw-section-space-md .fw-main-row .fw-container-fluid {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.fw-section-space-lg .fw-main-row-custom .fw-container,
+.fw-section-space-lg .fw-main-row .fw-container,
+.fw-section-space-lg .fw-main-row-custom .fw-container-fluid,
+.fw-section-space-lg .fw-main-row .fw-container-fluid {
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+/* Responsive */
+
+/* Screen 568px */
+
+@media (max-width: 767px) {
+    .fw-section-space-sm .fw-main-row .fw-container,
+    .fw-section-space-sm .fw-main-row .fw-container-fluid,
+    .fw-section-space-sm .fw-main-row-custom .fw-container,
+    .fw-section-space-sm .fw-main-row-custom .fw-container-fluid {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .fw-section-space-md .fw-main-row .fw-container,
+    .fw-section-space-md .fw-main-row .fw-container-fluid,
+    .fw-section-space-md .fw-main-row-custom .fw-container,
+    .fw-section-space-md .fw-main-row-custom .fw-container-fluid {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .fw-section-space-lg .fw-main-row .fw-container,
+    .fw-section-space-lg .fw-main-row .fw-container-fluid,
+    .fw-section-space-lg .fw-main-row-custom .fw-container,
+    .fw-section-space-lg .fw-main-row-custom .fw-container-fluid {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+}
+
+/* Screen 320px */
+
+@media (max-width: 479px) {
+    .fw-section-space-sm .fw-main-row .fw-container,
+    .fw-section-space-sm .fw-main-row .fw-container-fluid,
+    .fw-section-space-sm .fw-main-row-custom .fw-container,
+    .fw-section-space-sm .fw-main-row-custom .fw-container-fluid {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+    .fw-section-space-md .fw-main-row .fw-container,
+    .fw-section-space-md .fw-main-row .fw-container-fluid,
+    .fw-section-space-md .fw-main-row-custom .fw-container,
+    .fw-section-space-md .fw-main-row-custom .fw-container-fluid {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .fw-section-space-lg .fw-main-row .fw-container,
+    .fw-section-space-lg .fw-main-row .fw-container-fluid,
+    .fw-section-space-lg .fw-main-row-custom .fw-container,
+    .fw-section-space-lg .fw-main-row-custom .fw-container-fluid {
+        padding-top: 42px;
+        padding-bottom: 42px;
+    }
+}
+
+.fw_theme_bg_color_1 {
+    background-color: #d12a5c !important;
+}
+
+.fw_theme_hover_bg_color_1 {
+    background-color: #d12a5c !important;
+}
+
+.fw_theme_bg_color_2 {
+    background-color: #49ca9f !important;
+}
+
+.fw_theme_hover_bg_color_2 {
+    background-color: #49ca9f !important;
+}
+
+.fw_theme_bg_color_3 {
+    background-color: #1f1f1f !important;
+}
+
+.fw_theme_hover_bg_color_3 {
+    background-color: #1f1f1f !important;
+}
+
+.fw_theme_bg_color_4 {
+    background-color: #808080 !important;
+}
+
+.fw_theme_hover_bg_color_4 {
+    background-color: #808080 !important;
+}
+
+.fw_theme_bg_color_5 {
+    background-color: #ebebeb !important;
+}
+
+.fw_theme_hover_bg_color_5 {
+    background-color: #ebebeb !important;
+}
+
+.fw_theme_text_color_1 {
+    color: #d12a5c !important;
+}
+
+.fw_theme_text_color_2 {
+    color: #49ca9f !important;
+}
+
+.fw_theme_text_color_3 {
+    color: #1f1f1f !important;
+}
+
+.fw_theme_text_color_4 {
+    color: #808080 !important;
+}
+
+.fw_theme_text_color_5 {
+    color: #ebebeb !important;
+}
+
+.fw_theme_border_color_1 {
+    border: 1px solid #d12a5c !important;
+}
+
+.fw_theme_border_color_2 {
+    border: 1px solid #49ca9f !important;
+}
+
+.fw_theme_border_color_3 {
+    border: 1px solid #1f1f1f !important;
+}
+
+.fw_theme_border_color_4 {
+    border: 1px solid #808080 !important;
+}
+
+.fw_theme_border_color_5 {
+    border: 1px solid #ebebeb !important;
+}
+
+.fw_theme_border_only_color_1 {
+    border-color: #d12a5c !important;
+}
+
+.fw_theme_border_only_color_2 {
+    border-color: #49ca9f !important;
+}
+
+.fw_theme_border_only_color_3 {
+    border-color: #1f1f1f !important;
+}
+
+.fw_theme_border_only_color_4 {
+    border-color: #808080 !important;
+}
+
+.fw_theme_border_only_color_5 {
+    border-color: #ebebeb !important;
+}
+
+.fw_hover_bg_color_1:hover {
+    background-color: #d12a5c !important;
+}
+
+.fw_hover_bg_color_2:hover {
+    background-color: #49ca9f !important;
+}
+
+.fw_hover_bg_color_3:hover {
+    background-color: #1f1f1f !important;
+}
+
+.fw_hover_bg_color_4:hover {
+    background-color: #808080 !important;
+}
+
+.fw_hover_bg_color_5:hover {
+    background-color: #ebebeb !important;
+}
+
+/* Special Heading */
+
+/* -------------------------------------------------- */
+
+.fw-heading {
+    margin-bottom: 1em;
+    position: relative;
+    z-index: 50;
+}
+
+.fw-heading .fw-special-title {
+    margin: 0;
+}
+
+.fw-heading .fw-special-title span {
+    font-weight: normal;
+}
+
+.fw-heading .fw-special-subtitle {
+    margin-top: 5px;
+}
+
+.fw-heading.fw-heading-h5 .fw-special-subtitle,
+.fw-heading.fw-heading-h6 .fw-special-subtitle {
+    font-size: 100%;
+}
+
+.fw-heading.fw-heading-left {
+    text-align: left;
+}
+
+.fw-heading.fw-heading-center {
+    text-align: center;
+}
+
+.fw-heading.fw-heading-right {
+    text-align: right;
+}
+
+/* -------------------------------------------------- */
+
+/* Dividers & Space */
+
+/* -------------------------------------------------- */
+
+.fw-divider-space.space-sm {
+    height: 30px;
+}
+
+.fw-divider-space.space-md {
+    height: 60px;
+}
+
+.fw-divider-space.space-lg {
+    height: 100px;
+}
+
+.fw-divider-line.space-sm {
+    margin-bottom: 15px;
+    padding-top: 15px;
+}
+
+.fw-divider-line.space-md {
+    margin-bottom: 30px;
+    padding-top: 30px;
+}
+
+.fw-divider-line.space-lg {
+    margin-bottom: 50px;
+    padding-top: 50px;
+}
+
+/* Divider Special (text or icon) */
+
+.fw-divider-special.space-sm {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.fw-divider-special.space-md {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.fw-divider-special.space-lg {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.fw-divider-special .fw-divider-inner {
+    color: #d12a5c;
+    font-family: 'Quattrocento Sans';
+}
+
+/* Divider space (empty) */
+
+.fw-divider-space {
+    clear: both;
+    width: 100%;
+}
+
+/* Positionate the divider */
+
+.fw-divider.fw-divider-align-left {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.fw-divider.fw-divider-align-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fw-divider.fw-divider-align-right {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+/* Divider only Line */
+
+.fw-divider-line {
+    clear: both;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+}
+
+/* divider line styles */
+
+.fw-divider-line.fw-line-solid {
+    border-bottom: 2px solid #666;
+}
+
+.fw-divider-line.fw-line-dashed {
+    border-bottom: 2px dashed #666;
+}
+
+.fw-divider-line.fw-line-dotted {
+    border-bottom: 2px dotted #666;
+}
+
+.fw-divider-line.fw-line-double {
+    border-bottom: 3px double #666;
+}
+
+.fw-divider-line.fw-line-thick {
+    border-bottom: 4px solid #666;
+}
+
+/* Divider Special (text or icon) */
+
+.fw-divider-special {
+    clear: both;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+.fw-divider-special .fw-divider-title {
+    color: #666;
+}
+
+/* Title / Icon alignment */
+
+.fw-divider-special.title-right {
+    clear: both;
+}
+
+.fw-divider-special.title-left {
+    text-align: left;
+}
+
+.fw-divider-special.title-left .fw-divider-title {
+    padding-left: 0;
+}
+
+.fw-divider-special.title-right {
+    text-align: right;
+}
+
+.fw-divider-special.title-right .fw-divider-title {
+    padding-right: 0;
+}
+
+/* line holder styles */
+
+.fw-divider-special .fw-divider-holder {
+    border-color: #666;
+    content: "";
+    display: block;
+    position: absolute;
+    top: 50%;
+    margin-top: -0.5px;
+    /**/
+    width: 3000px;
+}
+
+.fw-divider-special .fw-divider-left {
+    margin-right: 10px;
+    right: 100%;
+}
+
+.fw-divider-special .fw-divider-right {
+    left: 100%;
+    margin-left: 10px;
+}
+
+.fw-divider-special.fw-line-solid .fw-divider-holder {
+    border-top-style: solid;
+    border-top-width: 1px;
+}
+
+.fw-divider-special.fw-line-dashed .fw-divider-holder {
+    border-top-style: dashed;
+    border-top-width: 1px;
+}
+
+.fw-divider-special.fw-line-dotted .fw-divider-holder {
+    border-top-style: dotted;
+    border-top-width: 1px;
+}
+
+.fw-divider-special.fw-line-double .fw-divider-holder {
+    border-top-style: double;
+    border-top-width: 3px;
+}
+
+.fw-divider-special.fw-line-thick .fw-divider-holder {
+    border-top-style: solid;
+    border-top-width: 4px;
+}
+
+.fw-divider-special.fw-line-none .fw-divider-holder {
+    display: none;
+}
+
+/* divider space top & bottom */
+
+.fw-divider-special .fw-divider-inner {
+    display: inline-block;
+    position: relative;
+    top: 50%;
+}
+
+/* divider icon & title size */
+
+.fw-divider-special.fw-divider-size-sm .fw-divider-inner {
+    font-size: 16px;
+}
+
+.fw-divider-special.fw-divider-size-md .fw-divider-inner {
+    font-size: 22px;
+}
+
+.fw-divider-special.fw-divider-size-lg .fw-divider-inner {
+    font-size: 36px;
+}
+
+/* Icon as Title */
+
+.fw-divider-special.fw-divider-icon-upload .fw-divider-inner,
+.fw-divider-special.fw-divider-icon .fw-divider-inner {
+    padding: 0;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+
+.fw-divider-icon.divider-bg-on .fw-divider-title,
+.fw-divider-icon-upload.divider-bg-on .fw-divider-title {
+    position: relative;
+    top: 1px;
+}
+
+.fw-divider-special.fw-divider-icon .fw-divider-inner .fw-divider-title i {
+    position: relative;
+    font-size: 18px;
+}
+
+.fw-divider-special.fw-divider-icon-upload .fw-divider-inner {
+    font-size: 12px !important;
+    line-height: 30px;
+}
+
+.fw-divider-special.fw-divider-icon-upload .fw-divider-inner .fw-divider-title {
+    vertical-align: middle;
+    top: 0;
+}
+
+.fw-divider-special.fw-divider-icon-upload .fw-divider-inner .fw-divider-title img {
+    width: 18px;
+}
+
+/* Style with background color */
+
+.divider-bg-on .fw-divider-inner {
+    padding: 0.5em 1em;
+    background-color: #666;
+    border-radius: 3px;
+    color: #fff;
+}
+
+.divider-bg-on .fw-divider-title {
+    color: #fff;
+}
+
+/* Icon Title */
+
+/* -------------------------------------------------- */
+
+/* Icon with Title */
+
+.fw-icon-title {
+    width: 100%;
+    padding: 10px 0;
+    position: relative;
+}
+
+.fw-icon-title.fw-icon-title-border-on .fw-icon-title-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+.fw-icon-title .fw-icon-title-icon,
+.fw-icon-title .fw-icon-title-name {
+    display: inline-block;
+}
+
+.fw-icon-title .fw-icon-title-icon {
+    display: inline-block;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.fw-icon-title.fw-icon-title-left .fw-icon-title-icon,
+.fw-icon-title.fw-icon-title-right .fw-icon-title-icon {
+    top: -1px;
+}
+
+.fw-icon-title h1.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title h2.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title h3.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title h4.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title h5.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title h6.fw-icon-title-text {
+    margin: 0;
+}
+
+.fw-icon-title img {
+    width: 100%;
+    height: 100%;
+    line-height: normal;
+}
+
+.fw-icon-title .fw-icon-title-name {
+    display: inline-block;
+    -ms-word-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* Content align left */
+
+.fw-icon-title.fw-content-align-left {
+    text-align: left;
+}
+
+/* Icon align left */
+
+.fw-icon-title.fw-content-align-left.fw-icon-title-left .fw-icon-title-icon {
+    margin-right: 12px;
+    float: left;
+}
+
+.fw-icon-title.fw-content-align-left.fw-icon-title-left .fw-icon-title-text {
+    float: right;
+}
+
+/* Icon align right */
+
+.fw-icon-title.fw-content-align-left.fw-icon-title-right .fw-icon-title-icon {
+    margin-left: 12px;
+    float: right;
+}
+
+.fw-icon-title.fw-content-align-left.fw-icon-title-right .fw-icon-title-text {
+    float: right;
+}
+
+/* Content align right */
+
+.fw-icon-title.fw-content-align-right {
+    text-align: right;
+}
+
+/* Icon align left */
+
+.fw-icon-title.fw-content-align-right.fw-icon-title-left .fw-icon-title-icon {
+    margin-right: 12px;
+}
+
+.fw-icon-title.fw-content-align-right.fw-icon-title-left .fw-icon-title-text {
+    float: right;
+}
+
+/* Icon align right */
+
+.fw-icon-title.fw-content-align-right.fw-icon-title-right .fw-icon-title-icon {
+    margin-left: 12px;
+    float: right;
+}
+
+.fw-icon-title.fw-content-align-right.fw-icon-title-right .fw-icon-title-text {
+    float: right;
+}
+
+/* Content align center */
+
+.fw-icon-title.fw-content-align-center {
+    text-align: center;
+}
+
+/* Icon align left */
+
+.fw-icon-title.fw-content-align-center.fw-icon-title-left .fw-icon-title-icon {
+    float: left;
+    margin-right: 12px;
+}
+
+.fw-icon-title.fw-content-align-center.fw-icon-title-left .fw-icon-title-text {
+    float: right;
+}
+
+/* Icon align right */
+
+.fw-icon-title.fw-content-align-center.fw-icon-title-right .fw-icon-title-icon {
+    float: right;
+    margin-left: 12px;
+}
+
+.fw-icon-title.fw-content-align-center.fw-icon-title-right .fw-icon-title-text {
+    float: left;
+}
+
+/* Icon Top & Bottom align */
+
+/* Icon Top & Bottom */
+
+.fw-icon-title.fw-content-align-center.fw-icon-title-top .fw-icon-title-name,
+.fw-icon-title.fw-content-align-center.fw-icon-title-bottom .fw-icon-title-name {
+    display: block;
+    width: 100%;
+}
+
+.fw-icon-title.fw-icon-title-top .fw-icon-title-name,
+.fw-icon-title.fw-icon-title-bottom .fw-icon-title-name {
+    line-height: normal;
+    text-align: center;
+}
+
+.fw-icon-title.fw-icon-title-top .fw-icon-title-name .fw-icon-title-icon,
+.fw-icon-title.fw-icon-title-bottom .fw-icon-title-name .fw-icon-title-icon {
+    display: block;
+    margin: 0 auto;
+}
+
+.fw-icon-title .fw-custom-icon-image {
+    overflow: hidden;
+}
+
+/* Special Heading */
+
+/* -------------------------------------------------- */
+
+.fw-heading .fw-special-subtitle {
+    font-family: 'Merriweather';
+    font-weight: 300;
+    font-style: normal;
+    font-size: 22px;
+    line-height: 39px;
+    letter-spacing: 0.5px;
+    color: #808080;
+}
+
+/* Accordion */
+
+/* Accordion */
+
+/* -------------------------------------------------- */
+
+.fw-accordion .panel-title a:before {
+    font-size: 14.11px;
+    margin-top: -8.5px;
+    width: 17px;
+    height: 17px;
+    line-height: 19px;
+}
+
+.panel-body * {
+    color: #a8a8a8;
+}
+
+.fw-countdown .fw-countdown-child span {
+    font-family: 'Quattrocento Sans';
+    font-size: 16.5px;
+    line-height: 28px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0px;
+    color: #a8a8a8;
+}
+
+/* Accordion */
+
+/* -------------------------------------------------- */
+
+.fw-accordion .panel-title {
+    position: relative;
+}
+
+.fw-accordion .panel-title a {
+    display: block;
+}
+
+.fw-accordion .panel-title a:before {
+    font-family: FontAwesome;
+    content: "\f068";
+    display: inline-block;
+    margin-left: 3px;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    font-weight: normal;
+    text-align: center;
+}
+
+.fw-accordion .panel-title a.collapsed:before {
+    content: "\f067";
+}
+
+.fw-accordion .panel-title i,
+.fw-accordion .panel-title img {
+    margin-right: 5px;
+}
+
+.fw-accordion .panel-title img {
+    position: relative;
+    top: -0.1em;
+}
+
+/* Tabs */
+
+/* -------------------------------------------------- */
+
+.fw-tabs .nav-tabs li i {
+    font-size: 18px;
+    position: relative;
+    top: 1px;
+    margin-right: 5px;
+}
+
+.fw-tabs .nav-tabs li img {
+    max-width: 18px;
+}
+
+/* Framed Tabs */
+
+.fw-tabs-framed .nav-tabs {
+    border-bottom: 2px solid #ddd;
+}
+
+.fw-tabs-framed .nav-tabs>li {
+    padding-top: 0;
+    margin-bottom: -2px;
+}
+
+.fw-tabs-framed .nav-tabs>li>a {
+    border: 2px solid #ddd;
+    background-color: #ededed;
+    padding: 8px 20px;
+    color: #666;
+    border-radius: 4px 4px 0 0;
+    -moz-border-radius: 4px 4px 0 0;
+    -webkit-border-radius: 4px 4px 0 0;
+}
+
+.fw-tabs-framed .nav-tabs>li>a:before {
+    content: '';
+    height: 2px;
+    background: #ddd;
+    position: absolute;
+    bottom: -2px;
+    left: -2px;
+    right: -2px;
+}
+
+.fw-tabs-framed .nav-tabs>li.active {
+    padding-top: 0;
+}
+
+.fw-tabs-framed .nav-tabs>li.active a:before {
+    background: #fff;
+    border-right: 2px solid #ddd;
+    border-left: 2px solid #ddd;
+}
+
+.fw-tabs-framed .nav-tabs>li.active>a,
+.fw-tabs-framed .nav-tabs>li.active>a:hover,
+.fw-tabs-framed .nav-tabs>li.active>a:focus {
+    background-color: #fff;
+    padding: 8px 20px;
+    border: 2px solid #ddd;
+    border-bottom: none;
+}
+
+.fw-tabs-framed .tab-content {
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-top: none;
+    padding: 20px;
+    border-radius: 0 0 4px 4px;
+}
+
+.fw-tabs-framed .tab-content p:last-child {
+    margin-bottom: 0;
+}
+
+.fw-tabs-framed .nav-justified>li {
+    padding-top: 0;
+    bottom: -2px;
+    margin-bottom: -2px;
+    padding-right: 2px;
+}
+
+.fw-tabs-framed .nav-justified>li:first-child {
+    border-left: none;
+}
+
+.fw-tabs-framed .nav-justified>li:last-child {
+    padding-right: 0;
+}
+
+.fw-tabs-framed .nav-justified>li a {
+    padding: 8px 20px;
+    border-bottom: 2px solid #ddd;
+    position: relative;
+}
+
+/* Minimalistic Tabs */
+
+.fw-tabs-minimal .nav-tabs {
+    border-bottom: 6px solid #ddd;
+}
+
+.fw-tabs-minimal .nav-tabs>li {
+    margin-bottom: 0;
+}
+
+.fw-tabs-minimal .nav-tabs>li>a {
+    background-color: transparent;
+    border: none;
+    padding: 8px 20px;
+    color: #666;
+    margin-bottom: -6px;
+}
+
+.fw-tabs-minimal .nav-tabs>li.active>a,
+.fw-tabs-minimal .nav-tabs>li.active>a:hover,
+.fw-tabs-minimal .nav-tabs>li.active>a:focus {
+    background-color: transparent;
+    border: none;
+}
+
+.fw-tabs-minimal .tab-content {
+    padding: 20px 0;
+}
+
+.fw-tabs-minimal .tab-content .tab-content-title {
+    display: block;
+}
+
+.fw-tabs-minimal .tab-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* tabs left */
+
+@media (min-width: 768px) {
+    .fw-tabs-left .nav-tabs {
+        border-bottom: 0;
+        float: left;
+        border-right: 2px solid #ddd;
+        margin: 0;
+    }
+    .fw-tabs-left .nav-tabs>li {
+        float: none;
+        padding-top: 0;
+        position: relative;
+        width: 150px;
+    }
+    .fw-tabs-left .nav-tabs>li>a {
+        margin-bottom: 3px;
+        border-radius: 4px 0 0 4px;
+        padding: 8px 10px;
+        border-right-color: transparent;
+        margin-right: 0;
+        white-space: normal;
+        border-right: none;
+    }
+    .fw-tabs-left .nav-tabs>li>a:before {
+        display: none;
+    }
+    .fw-tabs-left .nav-tabs>li.active a,
+    .fw-tabs-left .nav-tabs>li.active a:hover,
+    .fw-tabs-left .nav-tabs>li.active a:focus {
+        padding: 8px 10px;
+        margin-right: -2px;
+        border: 2px solid #ddd;
+        border-right: transparent;
+    }
+    .fw-tabs-left .tab-content {
+        margin-left: 150px;
+    }
+    .fw-tabs-left.fw-tabs-framed .tab-content {
+        border-top: 2px solid #ddd;
+        border-radius: 0 4px 4px 0;
+    }
+    /* Tabs Left in Minimal tabs */
+    .fw-tabs-left.fw-tabs-minimal .nav-tabs>li.active>a,
+    .fw-tabs-left.fw-tabs-minimal .nav-tabs>li.active>a:hover,
+    .fw-tabs-left.fw-tabs-minimal .nav-tabs>li.active>a:focus {
+        border: none;
+        margin-right: -6px;
+    }
+    .fw-tabs-left.fw-tabs-minimal .tab-content {
+        padding: 0 0 0 20px;
+        border-left: 6px solid #ddd;
+    }
+}
+
+/* Responsive */
+
+/* Screen 320px */
+
+@media(max-width:479px) {
+    .nav-tabs>li {
+        float: none;
+    }
+}
+
+.nav-tabs {
+    border-bottom: 1px solid #ddd;
+}
+
+.nav-tabs>li {
+    float: left;
+    margin-bottom: -1px;
+}
+
+.nav-tabs>li>a {
+    margin-right: 2px;
+    line-height: 1.428571429;
+    border: 1px solid transparent;
+    border-radius: 4px 4px 0 0;
+}
+
+.nav-tabs>li>a:hover {
+    border-color: #eee #eee #ddd;
+}
+
+.nav-tabs>li.active>a,
+.nav-tabs>li.active>a:hover,
+.nav-tabs>li.active>a:focus {
+    color: #555;
+    cursor: default;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-color: transparent;
+}
+
+.nav-tabs.nav-justified {
+    width: 100%;
+    border-bottom: 0;
+}
+
+.nav-tabs.nav-justified>li {
+    float: none;
+}
+
+.nav-tabs.nav-justified>li>a {
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.nav-tabs.nav-justified>.dropdown .dropdown-menu {
+    top: auto;
+    left: auto;
+}
+
+@media (min-width: 768px) {
+    .nav-tabs.nav-justified>li {
+        display: table-cell;
+        width: 1%;
+    }
+    .nav-tabs.nav-justified>li>a {
+        margin-bottom: 0;
+    }
+}
+
+.nav-tabs.nav-justified>li>a {
+    margin-right: 0;
+    border-radius: 4px;
+}
+
+.nav-tabs.nav-justified>.active>a,
+.nav-tabs.nav-justified>.active>a:hover,
+.nav-tabs.nav-justified>.active>a:focus {
+    border: 1px solid #ddd;
+}
+
+@media (min-width: 768px) {
+    .nav-tabs.nav-justified>li>a {
+        border-bottom: 1px solid #ddd;
+        border-radius: 4px 4px 0 0;
+    }
+    .nav-tabs.nav-justified>.active>a,
+    .nav-tabs.nav-justified>.active>a:hover,
+    .nav-tabs.nav-justified>.active>a:focus {
+        border-bottom-color: #fff;
+    }
+}
+
+.nav-pills>li {
+    float: left;
+}
+
+.nav-pills>li>a {
+    border-radius: 4px;
+}
+
+.nav-pills>li+li {
+    margin-left: 2px;
+}
+
+.nav-pills>li.active>a,
+.nav-pills>li.active>a:hover,
+.nav-pills>li.active>a:focus {
+    color: #fff;
+    background-color: #428bca;
+}
+
+.nav-stacked>li {
+    float: none;
+}
+
+.nav-stacked>li+li {
+    margin-top: 2px;
+    margin-left: 0;
+}
+
+.nav-justified {
+    width: 100%;
+}
+
+.nav-justified>li {
+    float: none;
+}
+
+.nav-justified>li>a {
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.nav-justified>.dropdown .dropdown-menu {
+    top: auto;
+    left: auto;
+}
+
+@media (min-width: 768px) {
+    .nav-justified>li {
+        display: table-cell;
+        width: 1%;
+    }
+    .nav-justified>li>a {
+        margin-bottom: 0;
+    }
+}
+
+.nav-tabs-justified {
+    border-bottom: 0;
+}
+
+.nav-tabs-justified>li>a {
+    margin-right: 0;
+    border-radius: 4px;
+}
+
+.nav-tabs-justified>.active>a,
+.nav-tabs-justified>.active>a:hover,
+.nav-tabs-justified>.active>a:focus {
+    border: 1px solid #ddd;
+}
+
+@media (min-width: 768px) {
+    .nav-tabs-justified>li>a {
+        border-bottom: 1px solid #ddd;
+        border-radius: 4px 4px 0 0;
+    }
+    .nav-tabs-justified>.active>a,
+    .nav-tabs-justified>.active>a:hover,
+    .nav-tabs-justified>.active>a:focus {
+        border-bottom-color: #fff;
+    }
+}
+
+.tab-content>.tab-pane {
+    display: none;
+}
+
+.tab-content>.active {
+    display: block;
+    float: left;
+}
+
+.nav-tabs .dropdown-menu {
+    margin-top: -1px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+.navbar {
+    position: relative;
+    min-height: 50px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+}
+
+@media (min-width: 768px) {
+    .navbar {
+        border-radius: 4px;
+    }
+}
+
+@media (min-width: 768px) {
+    .navbar-header {
+        float: left;
+    }
+}
+
+.navbar-collapse {
+    max-height: 340px;
+    padding-right: 15px;
+    padding-left: 15px;
+    overflow-x: visible;
+    -webkit-overflow-scrolling: touch;
+    border-top: 1px solid transparent;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1);
+}
+
+.navbar-collapse.in {
+    overflow-y: auto;
+}
+
+@media (min-width: 768px) {
+    .navbar-collapse {
+        width: auto;
+        border-top: 0;
+        box-shadow: none;
+    }
+    .navbar-collapse.collapse {
+        display: block !important;
+        height: auto !important;
+        padding-bottom: 0;
+        overflow: visible !important;
+    }
+    .navbar-collapse.in {
+        overflow-y: visible;
+    }
+    .navbar-fixed-top .navbar-collapse,
+    .navbar-static-top .navbar-collapse,
+    .navbar-fixed-bottom .navbar-collapse {
+        padding-right: 0;
+        padding-left: 0;
+    }
+}
+
+.container>.navbar-header,
+.container-fluid>.navbar-header,
+.container>.navbar-collapse,
+.container-fluid>.navbar-collapse {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+@media (min-width: 768px) {
+    .container>.navbar-header,
+    .container-fluid>.navbar-header,
+    .container>.navbar-collapse,
+    .container-fluid>.navbar-collapse {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+
+.navbar-static-top {
+    z-index: 1000;
+    border-width: 0 0 1px;
+}
+
+@media (min-width: 768px) {
+    .navbar-static-top {
+        border-radius: 0;
+    }
+}
+
+.navbar-fixed-top,
+.navbar-fixed-bottom {
+    position: fixed;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+}
+
+@media (min-width: 768px) {
+    .navbar-fixed-top,
+    .navbar-fixed-bottom {
+        border-radius: 0;
+    }
+}
+
+.navbar-fixed-top {
+    top: 0;
+    border-width: 0 0 1px;
+}
+
+.navbar-fixed-bottom {
+    bottom: 0;
+    margin-bottom: 0;
+    border-width: 1px 0 0;
+}
+
+.navbar-brand {
+    float: left;
+    height: 20px;
+    padding: 15px 15px;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+    text-decoration: none;
+}
+
+@media (min-width: 768px) {
+    .navbar>.container .navbar-brand,
+    .navbar>.container-fluid .navbar-brand {
+        margin-left: -15px;
+    }
+}
+
+.navbar-toggle {
+    position: relative;
+    float: right;
+    padding: 9px 10px;
+    margin-top: 8px;
+    margin-right: 15px;
+    margin-bottom: 8px;
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.navbar-toggle:focus {
+    outline: none;
+}
+
+.navbar-toggle .icon-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+}
+
+.navbar-toggle .icon-bar+.icon-bar {
+    margin-top: 4px;
+}
+
+@media (min-width: 768px) {
+    .navbar-toggle {
+        display: none;
+    }
+}
+
+.navbar-nav {
+    margin: 7.5px -15px;
+}
+
+.navbar-nav>li>a {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    line-height: 20px;
+}
+
+@media (max-width: 767px) {
+    .navbar-nav .open .dropdown-menu {
+        position: static;
+        float: none;
+        width: auto;
+        margin-top: 0;
+        background-color: transparent;
+        border: 0;
+        box-shadow: none;
+    }
+    .navbar-nav .open .dropdown-menu>li>a,
+    .navbar-nav .open .dropdown-menu .dropdown-header {
+        padding: 5px 15px 5px 25px;
+    }
+    .navbar-nav .open .dropdown-menu>li>a {
+        line-height: 20px;
+    }
+    .navbar-nav .open .dropdown-menu>li>a:hover,
+    .navbar-nav .open .dropdown-menu>li>a:focus {
+        background-image: none;
+    }
+}
+
+/* Testimonails */
+
+/* -------------------------------------------------- */
+
+.fw-testimonials {
+    position: relative;
+    opacity: 1;
+    width: 100%;
+    min-width: 320px;
+}
+
+.fw-testimonials.hide-slider {
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.fw-testimonials.hide-slider .fw-slider-item img {
+    visibility: hidden;
+}
+
+.fw-testimonials.hide-slider .fw-slider-prev,
+.fw-testimonials.hide-slider .fw-slider-next,
+.fw-testimonials.hide-slider .fw-slider-pagination,
+.fw-testimonials.hide-slider .fw-slider-caption {
+    opacity: 0 !important;
+}
+
+.fw-testimonials .fw-testimonials-item {
+    position: relative;
+}
+
+.fw-testimonials .fw-testimonials-text {
+    font-style: italic;
+}
+
+.fw-testimonials .fw-testimonials-text p {
+    margin-bottom: 1.4em;
+}
+
+.fw-testimonials .fw-testimonials-text p:last-child {
+    margin-bottom: 0;
+}
+
+.fw-testimonials .prev,
+.fw-testimonials .next {
+    height: 40px;
+    line-height: 40px;
+    font-size: 40px;
+    text-align: center;
+    font-weight: normal;
+    opacity: 0.3;
+}
+
+.fw-testimonials .prev:hover,
+.fw-testimonials .next:hover {
+    opacity: 0.4
+}
+
+.fw-testimonials .prev:active,
+.fw-testimonials .next:active {
+    margin-top: 1px;
+    opacity: 0.4
+}
+
+.fw-testimonials .prev i:before {
+    content: "\f104";
+}
+
+.fw-testimonials .next i:before {
+    content: "\f105";
+}
+
+.fw-testimonials .fw-testimonials-pagination a {
+    display: inline-block;
+    margin: 3px;
+    border-radius: 50%;
+    overflow: hidden;
+    opacity: 0.1;
+}
+
+.fw-testimonials .fw-testimonials-pagination a.selected,
+.fw-testimonials .fw-testimonials-pagination a:hover {
+    opacity: 0.3;
+}
+
+.fw-testimonials .fw-testimonials-pagination a span {
+    display: block;
+    text-indent: -300px;
+}
+
+/* Testimonials Type 1 */
+
+.fw-testimonials-1 {
+    text-align: center;
+}
+
+.fw-testimonials-1 .fw-testimonials-item {
+    text-align: center;
+}
+
+.fw-testimonials-1 .fw-testimonials-avatar img {
+    margin: 0 auto;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.fw-testimonials-1 .fw-testimonials-text {
+    text-align: center;
+    padding: 10px 10% 0;
+}
+
+.fw-testimonials-1 .fw-testimonials-author {
+    padding: 0 10px 0;
+}
+
+.fw-testimonials-1 .fw-testimonials-author .author-name {
+    display: block;
+}
+
+.fw-testimonials-1 .fw-testimonials-author .author-name strong {
+    font-style: normal;
+}
+
+.fw-testimonials-1 .fw-testimonials-author em {
+    font-size: 14px;
+}
+
+.fw-testimonials-1 .fw-testimonials-author .fw-testimonials-url:before {
+    content: " | ";
+    margin-left: 2px;
+}
+
+.fw-testimonials-1 .prev,
+.fw-testimonials-1 .next {
+    position: absolute;
+    z-index: 2;
+    top: 42%;
+    font-size: 40px;
+}
+
+.fw-testimonials-1 .prev i,
+.fw-testimonials-1 .next i {
+    position: relative;
+    top: -1px;
+}
+
+.fw-testimonials-1 .prev:active,
+.fw-testimonials-1 .next:active {
+    margin-top: 1px;
+}
+
+.fw-testimonials-1 .prev {
+    left: 1px;
+}
+
+.fw-testimonials-1 .prev i {
+    left: -2px;
+}
+
+.fw-testimonials-1 .prev i:before {
+    content: "\f104";
+}
+
+.fw-testimonials-1 .next {
+    right: 1px;
+}
+
+.fw-testimonials-1 .next i {
+    right: -2px;
+}
+
+.fw-testimonials-1 .next i:before {
+    content: "\f105";
+}
+
+.fw-testimonials-1 .fw-testimonials-pagination {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* style 2 */
+
+.fw-testimonials-2 .fw-testimonials-item {
+    margin-top: 1px;
+}
+
+.fw-testimonials-2 .fw-testimonials-text {
+    position: relative;
+    border-radius: 0;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.fw-testimonials-2 .fw-testimonials-text:before {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    border-style: solid;
+}
+
+.fw-testimonials-2 .fw-testimonials-text:before {
+    bottom: -15px;
+    margin-left: -1px;
+    border-width: 15px 15px 0 15px;
+}
+
+.fw-testimonials-2 .fw-testimonials-meta {
+    display: table;
+}
+
+.fw-testimonials-2 .fw-testimonials-meta>div {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.fw-testimonials-2 .fw-testimonials-avatar {
+    margin-right: 10px;
+}
+
+.fw-testimonials-2 .fw-testimonials-avatar img {
+    border-radius: 50%;
+}
+
+.fw-testimonials-2 .fw-testimonials-author {
+    padding: 0 0 0 20px;
+}
+
+.fw-testimonials-2 .fw-testimonials-author .author-name {
+    display: block;
+}
+
+.fw-testimonials-2 .fw-testimonials-author .author-name strong {
+    font-style: normal;
+}
+
+.fw-testimonials-2 .fw-testimonials-author em {
+    font-style: normal;
+    font-size: 14px;
+}
+
+.fw-testimonials-2 .fw-testimonials-author .fw-testimonials-url {
+    display: block;
+    font-size: 95%;
+}
+
+.fw-testimonials-2 .fw-testimonials-arrows {
+    display: inline-block;
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    z-index: 2;
+}
+
+.fw-testimonials-2 .fw-testimonials-arrows a {
+    margin: 0 5px;
+}
+
+.fw-testimonials-2 .fw-testimonials-pagination {
+    position: absolute;
+    display: inline-block;
+    bottom: 20px;
+    right: 70px;
+    z-index: 2;
+}
+
+.fw-testimonials.fw-testimonials-2 .fw-testimonials-pagination a.selected,
+.fw-testimonials.fw-testimonials-2 .fw-testimonials-pagination a:hover {
+    opacity: 0.5;
+}
+
+.fw-testimonials.fw-testimonials-2 .prev,
+.fw-testimonials.fw-testimonials-2 .next {
+    opacity: 0.5;
+}
+
+/* Responsive */
+
+/* Screen 568px */
+
+@media(max-width:767px) {
+    .fw-col-no-padding .fw-testimonials-1 .prev {
+        left: 10px;
+    }
+    .fw-col-no-padding .fw-testimonials-1 .prev i {
+        left: 0;
+    }
+    .fw-col-no-padding .fw-testimonials-1 .next {
+        right: 10px;
+    }
+    .fw-col-no-padding .fw-testimonials-1 .next i {
+        right: 0;
+    }
+}
+
+/* Screen 320px */
+
+@media(max-width:479px) {
+    .fw-testimonials-2 .fw-testimonials-pagination {
+        bottom: -5px;
+        right: 0;
+    }
+    .fw-testimonials-2 .fw-testimonials-arrows {
+        display: none;
+    }
+}
+
+.fw-testimonials-1 .fw-testimonials-avatar {
+    margin: 22.5px 0;
+}
+
+.fw-testimonials-1 .fw-testimonials-avatar .fw-testimonials-avatar-img {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+
+/* Quote */
+
+/* -------------------------------------------------- */
+
+.fw-quote {
+    margin: 0;
+}
+
+.fw-quote:after {
+    display: none;
+}
+
+.fw-quote .fw-quote-text *:last-child {
+    margin-bottom: 0;
+}
+
+.fw-quote small.fw-quote-author {
+    display: block;
+}
+
+.fw-quote small.fw-quote-author span {
+    display: block;
+}
+
+.fw-quote small.fw-quote-author .fw-quote-author-line {
+    display: inline-block;
+    max-width: 100%;
+    width: 33%;
+    height: 1px;
+    margin: 0.5em auto 0.5em auto;
+    background-color: #dee0e1;
+    overflow: hidden;
+}
+
+.fw-quote small.fw-quote-author:before {
+    display: none;
+}
+
+/* quote text align */
+
+.fw-quote.fw-quote-left small:before {
+    margin-left: 0;
+    margin-bottom: 1em;
+}
+
+.fw-quote.fw-quote-left:before {
+    text-align: left;
+}
+
+.fw-quote.fw-quote-left p:first-child:before {
+    text-align: left;
+}
+
+.fw-quote.fw-quote-right {
+    text-align: right;
+}
+
+.fw-quote.fw-quote-right small:before {
+    float: none;
+    margin-right: 0;
+    margin-bottom: 1em;
+}
+
+.fw-quote.fw-quote-right:before {
+    text-align: right;
+}
+
+.fw-quote.fw-quote-right p:first-child:before {
+    text-align: right;
+}
+
+.fw-quote.fw-quote-center {
+    text-align: center;
+}
+
+.fw-quote.fw-quote-center small:before {
+    margin: 5px auto 10px auto;
+}
+
+.fw-quote.fw-quote-center:before {
+    text-align: center;
+}
+
+.fw-symbols-quote {
+    display: block;
+}
+
+/* List */
+
+/* -------------------------------------------------- */
+
+.fw-list li {
+    color: #d12a5c;
+}
+
+.fw-list.list-accent i {
+    color: #d12a5c;
+}
+
+.list-default {
+    z-index: 1;
+    position: relative;
+}
+
+.list-numbers {
+    z-index: 1;
+    position: relative;
+}
+
+.list-icon {
+    z-index: 1;
+    position: relative;
+}
+
+.upload-icon {
+    z-index: 1;
+    position: relative;
+}
+
+/* Buttons Layout */
+
+/* -------------------------------------------------- */
+
+.fw-btn,
+.post-password-form input[type='submit'],
+.fw-widget-login .submit .fw-btn-login,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list,
+.form-submit .submit,
+.form-submit #submit,
+.fw-portfolio .fw-btn-portfolio-read-more,
+.fw-fade-slider .fw-slide-slider-button,
+.fw-image-video-slider .fw-image-video-slider-button,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button,
+.woocommerce.widget_shopping_cart a.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit.alt,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.fw_form_learning-quiz-quiz-form .submit input {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    color: #ffffff;
+    display: inline-block;
+    margin-bottom: 0;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    text-decoration: none;
+    white-space: nowrap;
+    outline: none;
+    position: relative;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    max-width: 100%;
+    /* Button side by side */
+}
+
+.fw-btn span,
+.fw-btn i,
+.post-password-form input[type='submit'] span,
+.post-password-form input[type='submit'] i,
+.fw-widget-login .submit .fw-btn-login span,
+.fw-widget-login .submit .fw-btn-login i,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list span,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i,
+.form-submit .submit span,
+.form-submit .submit i,
+.form-submit #submit span,
+.form-submit #submit i,
+.fw-portfolio .fw-btn-portfolio-read-more span,
+.fw-portfolio .fw-btn-portfolio-read-more i,
+.fw-fade-slider .fw-slide-slider-button span,
+.fw-fade-slider .fw-slide-slider-button i,
+.fw-image-video-slider .fw-image-video-slider-button span,
+.fw-image-video-slider .fw-image-video-slider-button i,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button span,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i,
+.woocommerce.widget_shopping_cart a.button span,
+.woocommerce.widget_shopping_cart a.button i,
+.woocommerce #respond input#submit span,
+.woocommerce #respond input#submit i,
+.woocommerce a.button span,
+.woocommerce a.button i,
+.woocommerce button.button span,
+.woocommerce button.button i,
+.woocommerce input.button span,
+.woocommerce input.button i,
+.woocommerce #respond input#submit.alt span,
+.woocommerce #respond input#submit.alt i,
+.woocommerce a.button.alt span,
+.woocommerce a.button.alt i,
+.woocommerce button.button.alt span,
+.woocommerce button.button.alt i,
+.woocommerce input.button.alt span,
+.woocommerce input.button.alt i,
+.fw_form_learning-quiz-quiz-form .submit input span,
+.fw_form_learning-quiz-quiz-form .submit input i {
+    position: relative;
+    top: 1px;
+}
+
+.fw-btn:hover,
+.fw-btn:focus,
+.post-password-form input[type='submit']:hover,
+.post-password-form input[type='submit']:focus,
+.fw-widget-login .submit .fw-btn-login:hover,
+.fw-widget-login .submit .fw-btn-login:focus,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list:hover,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list:focus,
+.form-submit .submit:hover,
+.form-submit .submit:focus,
+.form-submit #submit:hover,
+.form-submit #submit:focus,
+.fw-portfolio .fw-btn-portfolio-read-more:hover,
+.fw-portfolio .fw-btn-portfolio-read-more:focus,
+.fw-fade-slider .fw-slide-slider-button:hover,
+.fw-fade-slider .fw-slide-slider-button:focus,
+.fw-image-video-slider .fw-image-video-slider-button:hover,
+.fw-image-video-slider .fw-image-video-slider-button:focus,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button:hover,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button:focus,
+.woocommerce.widget_shopping_cart a.button:hover,
+.woocommerce.widget_shopping_cart a.button:focus,
+.woocommerce #respond input#submit:hover,
+.woocommerce #respond input#submit:focus,
+.woocommerce a.button:hover,
+.woocommerce a.button:focus,
+.woocommerce button.button:hover,
+.woocommerce button.button:focus,
+.woocommerce input.button:hover,
+.woocommerce input.button:focus,
+.woocommerce #respond input#submit.alt:hover,
+.woocommerce #respond input#submit.alt:focus,
+.woocommerce a.button.alt:hover,
+.woocommerce a.button.alt:focus,
+.woocommerce button.button.alt:hover,
+.woocommerce button.button.alt:focus,
+.woocommerce input.button.alt:hover,
+.woocommerce input.button.alt:focus,
+.fw_form_learning-quiz-quiz-form .submit input:hover,
+.fw_form_learning-quiz-quiz-form .submit input:focus {
+    text-decoration: none;
+    outline: none;
+}
+
+.fw-btn i,
+.fw-btn img,
+.post-password-form input[type='submit'] i,
+.post-password-form input[type='submit'] img,
+.fw-widget-login .submit .fw-btn-login i,
+.fw-widget-login .submit .fw-btn-login img,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list img,
+.form-submit .submit i,
+.form-submit .submit img,
+.form-submit #submit i,
+.form-submit #submit img,
+.fw-portfolio .fw-btn-portfolio-read-more i,
+.fw-portfolio .fw-btn-portfolio-read-more img,
+.fw-fade-slider .fw-slide-slider-button i,
+.fw-fade-slider .fw-slide-slider-button img,
+.fw-image-video-slider .fw-image-video-slider-button i,
+.fw-image-video-slider .fw-image-video-slider-button img,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button img,
+.woocommerce.widget_shopping_cart a.button i,
+.woocommerce.widget_shopping_cart a.button img,
+.woocommerce #respond input#submit i,
+.woocommerce #respond input#submit img,
+.woocommerce a.button i,
+.woocommerce a.button img,
+.woocommerce button.button i,
+.woocommerce button.button img,
+.woocommerce input.button i,
+.woocommerce input.button img,
+.woocommerce #respond input#submit.alt i,
+.woocommerce #respond input#submit.alt img,
+.woocommerce a.button.alt i,
+.woocommerce a.button.alt img,
+.woocommerce button.button.alt i,
+.woocommerce button.button.alt img,
+.woocommerce input.button.alt i,
+.woocommerce input.button.alt img,
+.fw_form_learning-quiz-quiz-form .submit input i,
+.fw_form_learning-quiz-quiz-form .submit input img {
+    margin-right: 5px;
+}
+
+.fw-btn i.pull-right,
+.fw-btn img.pull-right,
+.fw-btn i.pull-right-icon,
+.fw-btn img.pull-right-icon,
+.post-password-form input[type='submit'] i.pull-right,
+.post-password-form input[type='submit'] img.pull-right,
+.post-password-form input[type='submit'] i.pull-right-icon,
+.post-password-form input[type='submit'] img.pull-right-icon,
+.fw-widget-login .submit .fw-btn-login i.pull-right,
+.fw-widget-login .submit .fw-btn-login img.pull-right,
+.fw-widget-login .submit .fw-btn-login i.pull-right-icon,
+.fw-widget-login .submit .fw-btn-login img.pull-right-icon,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i.pull-right,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list img.pull-right,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i.pull-right-icon,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list img.pull-right-icon,
+.form-submit .submit i.pull-right,
+.form-submit .submit img.pull-right,
+.form-submit .submit i.pull-right-icon,
+.form-submit .submit img.pull-right-icon,
+.form-submit #submit i.pull-right,
+.form-submit #submit img.pull-right,
+.form-submit #submit i.pull-right-icon,
+.form-submit #submit img.pull-right-icon,
+.fw-portfolio .fw-btn-portfolio-read-more i.pull-right,
+.fw-portfolio .fw-btn-portfolio-read-more img.pull-right,
+.fw-portfolio .fw-btn-portfolio-read-more i.pull-right-icon,
+.fw-portfolio .fw-btn-portfolio-read-more img.pull-right-icon,
+.fw-fade-slider .fw-slide-slider-button i.pull-right,
+.fw-fade-slider .fw-slide-slider-button img.pull-right,
+.fw-fade-slider .fw-slide-slider-button i.pull-right-icon,
+.fw-fade-slider .fw-slide-slider-button img.pull-right-icon,
+.fw-image-video-slider .fw-image-video-slider-button i.pull-right,
+.fw-image-video-slider .fw-image-video-slider-button img.pull-right,
+.fw-image-video-slider .fw-image-video-slider-button i.pull-right-icon,
+.fw-image-video-slider .fw-image-video-slider-button img.pull-right-icon,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i.pull-right,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button img.pull-right,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i.pull-right-icon,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button img.pull-right-icon,
+.woocommerce.widget_shopping_cart a.button i.pull-right,
+.woocommerce.widget_shopping_cart a.button img.pull-right,
+.woocommerce.widget_shopping_cart a.button i.pull-right-icon,
+.woocommerce.widget_shopping_cart a.button img.pull-right-icon,
+.woocommerce #respond input#submit i.pull-right,
+.woocommerce #respond input#submit img.pull-right,
+.woocommerce #respond input#submit i.pull-right-icon,
+.woocommerce #respond input#submit img.pull-right-icon,
+.woocommerce a.button i.pull-right,
+.woocommerce a.button img.pull-right,
+.woocommerce a.button i.pull-right-icon,
+.woocommerce a.button img.pull-right-icon,
+.woocommerce button.button i.pull-right,
+.woocommerce button.button img.pull-right,
+.woocommerce button.button i.pull-right-icon,
+.woocommerce button.button img.pull-right-icon,
+.woocommerce input.button i.pull-right,
+.woocommerce input.button img.pull-right,
+.woocommerce input.button i.pull-right-icon,
+.woocommerce input.button img.pull-right-icon,
+.woocommerce #respond input#submit.alt i.pull-right,
+.woocommerce #respond input#submit.alt img.pull-right,
+.woocommerce #respond input#submit.alt i.pull-right-icon,
+.woocommerce #respond input#submit.alt img.pull-right-icon,
+.woocommerce a.button.alt i.pull-right,
+.woocommerce a.button.alt img.pull-right,
+.woocommerce a.button.alt i.pull-right-icon,
+.woocommerce a.button.alt img.pull-right-icon,
+.woocommerce button.button.alt i.pull-right,
+.woocommerce button.button.alt img.pull-right,
+.woocommerce button.button.alt i.pull-right-icon,
+.woocommerce button.button.alt img.pull-right-icon,
+.woocommerce input.button.alt i.pull-right,
+.woocommerce input.button.alt img.pull-right,
+.woocommerce input.button.alt i.pull-right-icon,
+.woocommerce input.button.alt img.pull-right-icon,
+.fw_form_learning-quiz-quiz-form .submit input i.pull-right,
+.fw_form_learning-quiz-quiz-form .submit input img.pull-right,
+.fw_form_learning-quiz-quiz-form .submit input i.pull-right-icon,
+.fw_form_learning-quiz-quiz-form .submit input img.pull-right-icon {
+    margin-right: 0;
+    margin-left: 5px;
+    position: relative;
+}
+
+.fw-btn i.pull-right,
+.fw-btn img.pull-right,
+.post-password-form input[type='submit'] i.pull-right,
+.post-password-form input[type='submit'] img.pull-right,
+.fw-widget-login .submit .fw-btn-login i.pull-right,
+.fw-widget-login .submit .fw-btn-login img.pull-right,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i.pull-right,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list img.pull-right,
+.form-submit .submit i.pull-right,
+.form-submit .submit img.pull-right,
+.form-submit #submit i.pull-right,
+.form-submit #submit img.pull-right,
+.fw-portfolio .fw-btn-portfolio-read-more i.pull-right,
+.fw-portfolio .fw-btn-portfolio-read-more img.pull-right,
+.fw-fade-slider .fw-slide-slider-button i.pull-right,
+.fw-fade-slider .fw-slide-slider-button img.pull-right,
+.fw-image-video-slider .fw-image-video-slider-button i.pull-right,
+.fw-image-video-slider .fw-image-video-slider-button img.pull-right,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i.pull-right,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button img.pull-right,
+.woocommerce.widget_shopping_cart a.button i.pull-right,
+.woocommerce.widget_shopping_cart a.button img.pull-right,
+.woocommerce #respond input#submit i.pull-right,
+.woocommerce #respond input#submit img.pull-right,
+.woocommerce a.button i.pull-right,
+.woocommerce a.button img.pull-right,
+.woocommerce button.button i.pull-right,
+.woocommerce button.button img.pull-right,
+.woocommerce input.button i.pull-right,
+.woocommerce input.button img.pull-right,
+.woocommerce #respond input#submit.alt i.pull-right,
+.woocommerce #respond input#submit.alt img.pull-right,
+.woocommerce a.button.alt i.pull-right,
+.woocommerce a.button.alt img.pull-right,
+.woocommerce button.button.alt i.pull-right,
+.woocommerce button.button.alt img.pull-right,
+.woocommerce input.button.alt i.pull-right,
+.woocommerce input.button.alt img.pull-right,
+.fw_form_learning-quiz-quiz-form .submit input i.pull-right,
+.fw_form_learning-quiz-quiz-form .submit input img.pull-right {
+    top: 0.3em;
+}
+
+.fw-btn img,
+.post-password-form input[type='submit'] img,
+.fw-widget-login .submit .fw-btn-login img,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list img,
+.form-submit .submit img,
+.form-submit #submit img,
+.fw-portfolio .fw-btn-portfolio-read-more img,
+.fw-fade-slider .fw-slide-slider-button img,
+.fw-image-video-slider .fw-image-video-slider-button img,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button img,
+.woocommerce.widget_shopping_cart a.button img,
+.woocommerce #respond input#submit img,
+.woocommerce a.button img,
+.woocommerce button.button img,
+.woocommerce input.button img,
+.woocommerce #respond input#submit.alt img,
+.woocommerce a.button.alt img,
+.woocommerce button.button.alt img,
+.woocommerce input.button.alt img,
+.fw_form_learning-quiz-quiz-form .submit input img {
+    position: relative;
+    top: -0.1em;
+}
+
+.fw-btn i,
+.post-password-form input[type='submit'] i,
+.fw-widget-login .submit .fw-btn-login i,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list i,
+.form-submit .submit i,
+.form-submit #submit i,
+.fw-portfolio .fw-btn-portfolio-read-more i,
+.fw-fade-slider .fw-slide-slider-button i,
+.fw-image-video-slider .fw-image-video-slider-button i,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button i,
+.woocommerce.widget_shopping_cart a.button i,
+.woocommerce #respond input#submit i,
+.woocommerce a.button i,
+.woocommerce button.button i,
+.woocommerce input.button i,
+.woocommerce #respond input#submit.alt i,
+.woocommerce a.button.alt i,
+.woocommerce button.button.alt i,
+.woocommerce input.button.alt i,
+.fw_form_learning-quiz-quiz-form .submit input i {
+    top: -1px;
+    vertical-align: middle;
+}
+
+.fw-btn.fw-btn-side-by-side,
+.post-password-form input[type='submit'].fw-btn-side-by-side,
+.fw-widget-login .submit .fw-btn-login.fw-btn-side-by-side,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list.fw-btn-side-by-side,
+.form-submit .submit.fw-btn-side-by-side,
+.form-submit #submit.fw-btn-side-by-side,
+.fw-portfolio .fw-btn-portfolio-read-more.fw-btn-side-by-side,
+.fw-fade-slider .fw-slide-slider-button.fw-btn-side-by-side,
+.fw-image-video-slider .fw-image-video-slider-button.fw-btn-side-by-side,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button.fw-btn-side-by-side,
+.woocommerce.widget_shopping_cart a.button.fw-btn-side-by-side,
+.woocommerce #respond input#submit.fw-btn-side-by-side,
+.woocommerce a.button.fw-btn-side-by-side,
+.woocommerce button.button.fw-btn-side-by-side,
+.woocommerce input.button.fw-btn-side-by-side,
+.woocommerce #respond input#submit.alt.fw-btn-side-by-side,
+.woocommerce a.button.alt.fw-btn-side-by-side,
+.woocommerce button.button.alt.fw-btn-side-by-side,
+.woocommerce input.button.alt.fw-btn-side-by-side,
+.fw_form_learning-quiz-quiz-form .submit input.fw-btn-side-by-side {
+    margin-right: 10px;
+}
+
+.fw-btn.fw-btn-side-by-side:last-child,
+.post-password-form input[type='submit'].fw-btn-side-by-side:last-child,
+.fw-widget-login .submit .fw-btn-login.fw-btn-side-by-side:last-child,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list.fw-btn-side-by-side:last-child,
+.form-submit .submit.fw-btn-side-by-side:last-child,
+.form-submit #submit.fw-btn-side-by-side:last-child,
+.fw-portfolio .fw-btn-portfolio-read-more.fw-btn-side-by-side:last-child,
+.fw-fade-slider .fw-slide-slider-button.fw-btn-side-by-side:last-child,
+.fw-image-video-slider .fw-image-video-slider-button.fw-btn-side-by-side:last-child,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button.fw-btn-side-by-side:last-child,
+.woocommerce.widget_shopping_cart a.button.fw-btn-side-by-side:last-child,
+.woocommerce #respond input#submit.fw-btn-side-by-side:last-child,
+.woocommerce a.button.fw-btn-side-by-side:last-child,
+.woocommerce button.button.fw-btn-side-by-side:last-child,
+.woocommerce input.button.fw-btn-side-by-side:last-child,
+.woocommerce #respond input#submit.alt.fw-btn-side-by-side:last-child,
+.woocommerce a.button.alt.fw-btn-side-by-side:last-child,
+.woocommerce button.button.alt.fw-btn-side-by-side:last-child,
+.woocommerce input.button.alt.fw-btn-side-by-side:last-child,
+.fw_form_learning-quiz-quiz-form .submit input.fw-btn-side-by-side:last-child {
+    margin-right: 0;
+}
+
+.fw-btn.fw-btn-full,
+.post-password-form input[type='submit'].fw-btn-full,
+.fw-widget-login .submit .fw-btn-login.fw-btn-full,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list.fw-btn-full,
+.form-submit .submit.fw-btn-full,
+.form-submit #submit.fw-btn-full,
+.fw-portfolio .fw-btn-portfolio-read-more.fw-btn-full,
+.fw-fade-slider .fw-slide-slider-button.fw-btn-full,
+.fw-image-video-slider .fw-image-video-slider-button.fw-btn-full,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button.fw-btn-full,
+.woocommerce.widget_shopping_cart a.button.fw-btn-full,
+.woocommerce #respond input#submit.fw-btn-full,
+.woocommerce a.button.fw-btn-full,
+.woocommerce button.button.fw-btn-full,
+.woocommerce input.button.fw-btn-full,
+.woocommerce #respond input#submit.alt.fw-btn-full,
+.woocommerce a.button.alt.fw-btn-full,
+.woocommerce button.button.alt.fw-btn-full,
+.woocommerce input.button.alt.fw-btn-full,
+.fw_form_learning-quiz-quiz-form .submit input.fw-btn-full {
+    width: 100%;
+}
+
+/* Buttons Size */
+
+.fw-btn-lg,
+.fw-fade-slider .fw-slide-slider-button,
+.fw-image-video-slider .fw-image-video-slider-button,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button {
+    padding: 17px 45px;
+    font-size: 14px;
+    line-height: 35px;
+}
+
+.fw-btn-md,
+.post-password-form input[type='submit'],
+.fw-widget-login .submit .fw-btn-login,
+.form-submit .submit,
+.form-submit #submit,
+.fw-portfolio .fw-btn-portfolio-read-more,
+.woocommerce.widget_shopping_cart a.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit.alt,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.fw_form_learning-quiz-quiz-form .submit input {
+    padding: 12px 25px;
+    font-size: 12px;
+    line-height: 30px;
+}
+
+.fw-btn-sm,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list {
+    padding: 6px 15px;
+    font-size: 11px;
+    line-height: 26px;
+}
+
+/* Buttons Style 1 */
+
+.fw-btn-1,
+.fw-widget-login .submit .fw-btn-login,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list,
+.form-submit .submit,
+.form-submit #submit,
+.woocommerce.widget_shopping_cart a.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit.alt,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.fw_form_learning-quiz-quiz-form .submit input {
+    background-color: #d12a5c;
+    border-color: transparent;
+    border-width: 0;
+    color: #ffffff;
+    border-radius: 0;
+}
+
+.fw-btn-1:hover,
+.fw-btn-1:focus,
+.fw-widget-login .submit .fw-btn-login:hover,
+.fw-widget-login .submit .fw-btn-login:focus,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list:hover,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list:focus,
+.form-submit .submit:hover,
+.form-submit .submit:focus,
+.form-submit #submit:hover,
+.form-submit #submit:focus,
+.woocommerce.widget_shopping_cart a.button:hover,
+.woocommerce.widget_shopping_cart a.button:focus,
+.woocommerce #respond input#submit:hover,
+.woocommerce #respond input#submit:focus,
+.woocommerce a.button:hover,
+.woocommerce a.button:focus,
+.woocommerce button.button:hover,
+.woocommerce button.button:focus,
+.woocommerce input.button:hover,
+.woocommerce input.button:focus,
+.woocommerce #respond input#submit.alt:hover,
+.woocommerce #respond input#submit.alt:focus,
+.woocommerce a.button.alt:hover,
+.woocommerce a.button.alt:focus,
+.woocommerce button.button.alt:hover,
+.woocommerce button.button.alt:focus,
+.woocommerce input.button.alt:hover,
+.woocommerce input.button.alt:focus,
+.fw_form_learning-quiz-quiz-form .submit input:hover,
+.fw_form_learning-quiz-quiz-form .submit input:focus {
+    background-color: #49ca9f;
+    color: #ffffff;
+}
+
+.fw-btn-1:active,
+.fw-widget-login .submit .fw-btn-login:active,
+.fw-side-posts-list li .posts-content .fw-btn-side-posts-list:active,
+.form-submit .submit:active,
+.form-submit #submit:active,
+.woocommerce.widget_shopping_cart a.button:active,
+.woocommerce #respond input#submit:active,
+.woocommerce a.button:active,
+.woocommerce button.button:active,
+.woocommerce input.button:active,
+.woocommerce #respond input#submit.alt:active,
+.woocommerce a.button.alt:active,
+.woocommerce button.button.alt:active,
+.woocommerce input.button.alt:active,
+.fw_form_learning-quiz-quiz-form .submit input:active {
+    box-shadow: inset 0 0 20px #278666;
+}
+
+/* Buttons Style 2 */
+
+.fw-btn-2,
+.post-password-form input[type='submit'],
+.fw-portfolio .fw-btn-portfolio-read-more,
+.fw-fade-slider .fw-slide-slider-button,
+.fw-image-video-slider .fw-image-video-slider-button,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button {
+    background-color: transparent;
+    border-color: #d12a5c;
+    border-width: 2px;
+    color: #ffffff;
+    border-radius: 0;
+}
+
+.fw-btn-2:hover,
+.fw-btn-2:focus,
+.post-password-form input[type='submit']:hover,
+.post-password-form input[type='submit']:focus,
+.fw-portfolio .fw-btn-portfolio-read-more:hover,
+.fw-portfolio .fw-btn-portfolio-read-more:focus,
+.fw-fade-slider .fw-slide-slider-button:hover,
+.fw-fade-slider .fw-slide-slider-button:focus,
+.fw-image-video-slider .fw-image-video-slider-button:hover,
+.fw-image-video-slider .fw-image-video-slider-button:focus,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button:hover,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button:focus {
+    background-color: #49ca9f;
+    color: #ffffff;
+    border-color: #49ca9f;
+}
+
+.fw-btn-2:active,
+.post-password-form input[type='submit']:active,
+.fw-portfolio .fw-btn-portfolio-read-more:active,
+.fw-fade-slider .fw-slide-slider-button:active,
+.fw-image-video-slider .fw-image-video-slider-button:active,
+.fw-reload-slider ul li .fw-reload-slider-content .fw-reload-slider-button:active {
+    box-shadow: inset 0 0 20px #278666;
+}
+
+/* Buttons Style 3 */
+
+.fw-btn-3 {
+    background-color: transparent;
+    border-top: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    color: #ffffff;
+    border-radius: 0px;
+}
+
+.fw-btn-3:hover,
+.fw-btn-3:focus {
+    border-top-color: #49ca9f;
+    border-bottom-color: #49ca9f;
+    background-color: #49ca9f;
+    color: #ffffff;
+}
+
+.fw-btn-3:active {
+    box-shadow: inset 0 0 20px #278666;
+}
+
+/* Icon Title */
+
+/* -------------------------------------------------- */
+
+.fw-icon-title .fw-icon-title-icon {
+    color: #1f1f1f;
+    font-size: 0;
+}
+
+.fw-icon-title .fw-icon-title-name {
+    color: #1f1f1f;
+}
+
+.fw-icon-title .fw-icon-title-name a {
+    color: #1f1f1f;
+}
+
+/* Icons Box */
+
+/* -------------------------------------------------- */
+
+/* Icon box style 1 */
+
+.fw-iconbox-1 .fw-iconbox-image {
+    color: #d12a5c;
+}
+
+.fw-iconbox-1.bg-on .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+    background-color: #d12a5c;
+    font-size: 28px;
+}
+
+.fw-iconbox-1.fw-iconbox-image-type .fw-iconbox-image {
+    width: 80px;
+    height: 80px;
+}
+
+/* Icon box style 2 */
+
+.fw-iconbox-2 .fw-iconbox-image {
+    color: #d12a5c;
+}
+
+.fw-iconbox-2.bg-on .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    background-color: #d12a5c;
+}
+
+.fw-iconbox-2.fw-iconbox-image-type .fw-iconbox-image {
+    width: 40px;
+    height: 40px;
+}
+
+/* Icon box style 3 */
+
+.fw-iconbox-3 .fw-iconbox-image {
+    color: #d12a5c;
+}
+
+.fw-iconbox-3.fw-iconbox-image-type .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+}
+
+.fw-iconbox-3.bg-on .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+    line-height: 52px;
+    font-size: 28px;
+    background-color: #d12a5c;
+}
+
+/* Image Box */
+
+/* -------------------------------------------------- */
+
+.fw-imagebox-subtitle {
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 39px;
+    letter-spacing: 0.5px;
+    color: #808080;
+}
+
+.fw-iconbox-1 {
+    text-align: center;
+    position: relative;
+}
+
+.fw-iconbox-1.bg-on .fw-iconbox-image {
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    background-color: #b16b3c;
+    font-size: 28px;
+}
+
+.fw-iconbox-1 .fw-iconbox-image {
+    width: 40px;
+    font-size: 40px;
+    line-height: 40px;
+    color: #b16b3c;
+    border-radius: 3px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 0.4em;
+}
+
+.fw-iconbox .fw-iconbox-image {
+    text-align: center;
+}
+
+.fw-iconbox-1.icon-circle .fw-iconbox-image {
+    border-radius: 50%;
+}
+
+.fw-iconbox-2.bg-on .fw-iconbox-image {
+    color: #fff;
+    margin-right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    background-color: #b16b3c;
+}
+
+.fw-iconbox-2 .fw-iconbox-image {
+    float: left;
+    width: 40px;
+    font-size: 40px;
+    line-height: 40px;
+    color: #b16b3c;
+    text-align: center;
+    border-radius: 3px;
+    position: relative;
+}
+
+.fw-iconbox-2 {
+    text-align: left;
+    position: relative;
+}
+
+.fw-iconbox-3 {
+    text-align: left;
+    position: relative;
+}
+
+.fw-iconbox-2.icon-circle .fw-iconbox-image {
+    border-radius: 50%;
+}
+
+.fw-iconbox-2.bg-on .fw-iconbox-image {
+    color: #fff;
+    margin-right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    background-color: #b16b3c;
+}
+
+.fw-iconbox-2 .fw-iconbox-image {
+    float: left;
+    width: 40px;
+    font-size: 40px;
+    line-height: 40px;
+    color: #b16b3c;
+    text-align: center;
+    border-radius: 3px;
+    position: relative;
+}
+
+.fw-iconbox-3 {
+    text-align: left;
+}
+
+.fw-iconbox-3.icon-circle .fw-iconbox-image {
+    border-radius: 50%;
+}
+
+.fw-iconbox-3.bg-on .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+    line-height: 52px;
+    font-size: 28px;
+    background-color: #b16b3c;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.fw-iconbox-3 .fw-iconbox-image {
+    float: left;
+    width: 40px;
+    font-size: 40px;
+    line-height: 40px;
+    color: #b16b3c;
+    border-radius: 3px;
+    margin-right: 20px;
+    position: relative;
+}
+
+.fw-iconbox-3 .fw-iconbox-aside {
+    display: inline;
+}
+
+.fw-iconbox-title {
+    float: left;
+}
+
+.fw-iconbox-text {
+    display: block;
+}
+
+.fw-iconbox-text {
+    float: left;
+}
+
+.fw-iconbox-1 .fw-iconbox-title {
+    float: none;
+}
+
+.fw-iconbox-4.fw-icon-left,
+.fw-iconbox-4.fw-icon-right {
+    text-align: left;
+}
+
+.fw-iconbox-4.fw-iconbox {
+    position: relative;
+}
+
+.fw-iconbox-4.fw-icon-left .fw-iconbox-image {
+    left: 0;
+}
+
+.fw-iconbox-4.fw-icon-left .fw-iconbox-image,
+.fw-iconbox-4.fw-icon-right .fw-iconbox-image {
+    top: 50%;
+    margin-top: -25px;
+}
+
+.fw-iconbox-4.icon-circle .fw-iconbox-image {
+    border-radius: 50%;
+}
+
+.fw-iconbox-4.bg-on .fw-iconbox-image {
+    width: 50px;
+    height: 50px;
+    background-color: #b16b3c;
+    font-size: 35px;
+    color: #fff;
+}
+
+.fw-iconbox-4 .fw-iconbox-image {
+    width: auto;
+    font-size: 50px;
+    line-height: 50px;
+    color: #b16b3c;
+    border-radius: 3px;
+    margin: 0;
+    position: absolute;
+}
+
+.fw-iconbox-4.fw-icon-top,
+.fw-iconbox-4.fw-icon-bottom {
+    text-align: center;
+}
+
+.fw-iconbox-4.fw-icon-top .fw-iconbox-image {
+    top: 0;
+}
+
+.fw-iconbox-4.fw-icon-top .fw-iconbox-image,
+.fw-iconbox-4.fw-icon-bottom .fw-iconbox-image {
+    left: 50%;
+    margin-left: -25px;
+}
+
+.fw-iconbox-4.fw-icon-left,
+.fw-iconbox-4.fw-icon-right {
+    text-align: left;
+}
+
+.fw-iconbox-4.fw-icon-right .fw-iconbox-image {
+    right: 0;
+}
+
+.fw-iconbox-4.fw-icon-top,
+.fw-iconbox-4.fw-icon-bottom {
+    text-align: center;
+}
+
+.fw-iconbox-4.fw-icon-bottom .fw-iconbox-image {
+    bottom: 0;
+}
+
+.fw-iconbox-4 .fw-iconbox-aside {
+    padding: 30px;
+}
